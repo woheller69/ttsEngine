@@ -1,0 +1,4 @@
+„SherpaTTS“ – tai „Android“ teksto į kalbą variklis su „Piper“ arba „Coqui“ balsais, sukurtas naudojant „Next-gen Kaldi“.
+Pirmą kartą paleista programa atsisiunčia jūsų pasirinktą balso modelį iš „Hugging Face“.
+Atkreipkite dėmesį: tik tam reikia leidimo naudotis internetu.
+Atsisiuntus modelį, tekstas įgarsinamas visiškai be interneto – privatu ir patogu.
