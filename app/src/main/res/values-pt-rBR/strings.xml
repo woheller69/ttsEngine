@@ -19,16 +19,4 @@
     <string name="apply_system_speed">Aplicar configurações do sistema (velocidade / timbre) para uso do motor de TTS no sistema inteiro</string>
     <string name="volume">Volume</string>
     <string name="one_model_per_language">Somente um modelo por idioma!</string>
-    <string name="install_from_sd"></string>
-    <string name="language_already_installed"></string>
-    <string name="enter_model_name"></string>
-    <string name="preload_model"></string>
-    <string name="strip_ssml"></string>
-    <string name="enter_language_code"></string>
-    <string name="cancel"></string>
-    <string name="error_copying_files"></string>
-    <string name="select_model_file"></string>
-    <string name="language_code_error"></string>
-    <string name="select_tokens_file"></string>
-    <string name="app_name" translatable="false"></string>
 </resources>

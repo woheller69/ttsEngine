@@ -29,6 +29,4 @@
     <string name="language_code_error">Neplatný kód jazyka. Zadejte prosím třípísmenný kód.</string>
     <string name="language_already_installed">Jazyk je již nainstalován</string>
     <string name="error_copying_files">Chyba při kopírování souborů</string>
-    <string name="app_name" translatable="false"></string>
-    <string name="preload_model"></string>
 </resources>

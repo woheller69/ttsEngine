@@ -18,17 +18,4 @@
     <string name="coqui_models">Modelli Coqui</string>
     <string name="apply_system_speed">Applicare le impostazioni di sistema (velocità/tono) per l\'utilizzo come motore TTS a livello di sistema</string>
     <string name="volume">Volume</string>
-    <string name="install_from_sd"></string>
-    <string name="language_already_installed"></string>
-    <string name="enter_model_name"></string>
-    <string name="preload_model"></string>
-    <string name="strip_ssml"></string>
-    <string name="enter_language_code"></string>
-    <string name="cancel"></string>
-    <string name="error_copying_files"></string>
-    <string name="select_model_file"></string>
-    <string name="language_code_error"></string>
-    <string name="one_model_per_language"></string>
-    <string name="app_name" translatable="false"></string>
-    <string name="select_tokens_file"></string>
 </resources>
