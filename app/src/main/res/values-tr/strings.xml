@@ -6,7 +6,7 @@
     <string name="stop">Durdur</string>
     <string name="speed">Konuşma hızı</string>
     <string name="speaker_id">Konuşmacı Kimliği:</string>
-    <string name="language_id">Dil </string>
+    <string name="language_id">Dil</string>
     <string name="input">Oluşturulacak metin</string>
     <string name="download_language">Dil İndir</string>
     <string name="test_languages">Model örneklerine göz atın</string>
