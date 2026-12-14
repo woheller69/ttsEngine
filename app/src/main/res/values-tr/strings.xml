@@ -19,4 +19,15 @@
     <string name="apply_system_speed">Sistem genelinde TTS motoru olarak kullanılmak üzere sistem ayarlarını (hız/perde) uygulayın</string>
     <string name="volume">Ses seviyesi</string>
     <string name="one_model_per_language">Her dil için sadece 1 model!</string>
+    <string name="install_from_sd"></string>
+    <string name="language_already_installed"></string>
+    <string name="enter_model_name"></string>
+    <string name="preload_model"></string>
+    <string name="strip_ssml"></string>
+    <string name="enter_language_code"></string>
+    <string name="cancel"></string>
+    <string name="error_copying_files"></string>
+    <string name="select_model_file"></string>
+    <string name="language_code_error"></string>
+    <string name="select_tokens_file"></string>
 </resources>
