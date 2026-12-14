@@ -30,4 +30,5 @@
     <string name="strip_ssml">Dezgolește etichete SSML (beta)</string>
     <string name="enter_language_code">Codul ISO 639-2 cu 3 litere</string>
     <string name="app_name" translatable="false"></string>
+    <string name="preload_model"></string>
 </resources>
