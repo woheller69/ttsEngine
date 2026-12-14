@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="start_main">LOS GEHT\'S</string>
     <string name="error_download">Fehler beim Herunterladen</string>
@@ -7,7 +8,7 @@
     <string name="stop">Anhalten</string>
     <string name="speed">Geschwindigkeit</string>
     <string name="speaker_id">Sprecher ID:</string>
-    <string name="language_id">Sprache\u2009</string>
+    <string name="language_id">Sprache </string>
     <string name="input">Text für die Sprachausgabe</string>
     <string name="download_language">Sprache herunterladen</string>
     <string name="test_languages">Modelle testen</string>
@@ -19,4 +20,15 @@
     <string name="volume">Lautstärke</string>
     <string name="one_model_per_language">Nur 1 Modell je Sprache!</string>
     <string name="preload_model">Model nach Neustart vorab laden</string>
+    <string name="install_from_sd"></string>
+    <string name="language_already_installed"></string>
+    <string name="enter_model_name"></string>
+    <string name="strip_ssml"></string>
+    <string name="enter_language_code"></string>
+    <string name="cancel"></string>
+    <string name="error_copying_files"></string>
+    <string name="select_model_file"></string>
+    <string name="language_code_error"></string>
+    <string name="app_name" translatable="false"></string>
+    <string name="select_tokens_file"></string>
 </resources>
