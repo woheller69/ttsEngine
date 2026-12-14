@@ -29,4 +29,6 @@
     <string name="language_code_error">Érvénytelen nyelvkód. Adjon meg egy 3 betűs kódot.</string>
     <string name="language_already_installed">A nyelv már telepítve van</string>
     <string name="error_copying_files">Hiba a fájlok másolásakor</string>
+    <string name="preload_model"></string>
+    <string name="app_name" translatable="false"></string>
 </resources>
