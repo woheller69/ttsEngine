@@ -30,4 +30,5 @@
     <string name="select_model_file"></string>
     <string name="language_code_error"></string>
     <string name="select_tokens_file"></string>
+    <string name="app_name" translatable="false"></string>
 </resources>
