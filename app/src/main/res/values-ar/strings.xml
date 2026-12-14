@@ -14,7 +14,7 @@
     <string name="stop">إيقاف</string>
     <string name="speed">السرعة</string>
     <string name="speaker_id">معرف المتحدث:</string>
-    <string name="language_id">اللغة </string>
+    <string name="language_id">اللغة</string>
     <string name="input">النص المراد إنشاؤه</string>
     <string name="download_language">تنزيل اللغة</string>
     <string name="test_languages">تجربة النماذج</string>
