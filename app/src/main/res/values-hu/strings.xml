@@ -7,7 +7,7 @@
     <string name="play">Lejátszás</string>
     <string name="stop">Leállítás</string>
     <string name="speed">Sebesség</string>
-    <string name="language_id">Nyelv </string>
+    <string name="language_id">Nyelv</string>
     <string name="input">Létrehozandó szöveg</string>
     <string name="download_language">Nyelv letöltése</string>
     <string name="test_languages">Próbáljon ki modelleket</string>

@@ -7,7 +7,7 @@
     <string name="play">Воспроизвести</string>
     <string name="stop">Остановить</string>
     <string name="speed">Скорость</string>
-    <string name="language_id">Язык </string>
+    <string name="language_id">Язык</string>
     <string name="input">Текст для генерации</string>
     <string name="test_languages">Попробуйте модели</string>
     <string name="delete_language">Удалить язык</string>

@@ -9,7 +9,7 @@
     <string name="stop">停止</string>
     <string name="speed">速度</string>
     <string name="speaker_id">发言者ID:</string>
-    <string name="language_id">语言 </string>
+    <string name="language_id">语言</string>
     <string name="input">生成文本</string>
     <string name="test_languages">尝试模型</string>
     <string name="add_language">添加语言</string>
