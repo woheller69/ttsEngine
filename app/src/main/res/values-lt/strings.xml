@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="start_main">PRADĖTI</string>
+    <string name="error_download">Atsisiuntimo klaida</string>
+    <string name="dialog_StarOnGitHub">Patinka ši programa? Skirkite jai žvaigždutę svetainėje „GitHub“ arba per „PayPal“ nupirkite kūrėjui kavos.</string>
+    <string name="dialog_Later_button">Gal vėliau</string>
+    <string name="play">Paleisti</string>
+    <string name="stop">Stabdyti</string>
+    <string name="speed">Greitis</string>
+    <string name="speaker_id">Kalbėtojo ID:</string>
+    <string name="language_id">Kalba\u2009</string>
+    <string name="input">Įgarsinamas tekstas</string>
+    <string name="download_language">Atsisiųsti kalbą</string>
+    <string name="test_languages">Išbandyti modelius</string>
+    <string name="add_language">Pridėti kalbą</string>
+    <string name="delete_language">Ištrinti kalbą</string>
+    <string name="piper_models">„Piper“ modeliai</string>
+    <string name="coqui_models">„Coqui“ modeliai</string>
+    <string name="apply_system_speed">Taikyti sistemos nustatymus (greitis / tonas), kai programa naudojama kaip sistemos teksto į kalbą variklis</string>
+    <string name="volume">Garsumas</string>
+    <string name="one_model_per_language">Vienai kalbai – tik 1 modelis!</string>
+    <string name="strip_ssml">Šalinti SSML žymes (beta)</string>
+    <string name="install_from_sd">Įdiegti „Piper“ modelį iš SD kortelės</string>
+    <string name="enter_language_code">Trijų raidžių ISO 639-2 kodas</string>
+    <string name="enter_model_name">Įveskite modelio pavadinimą</string>
+    <string name="select_model_file">Pasirinkite failą model.onnx</string>
+    <string name="select_tokens_file">Pasirinkite failą tokens.txt</string>
+    <string name="cancel">Atšaukti</string>
+    <string name="language_code_error">Netinkamas kalbos kodas. Įveskite trijų raidžių kodą.</string>
+    <string name="language_already_installed">Kalba jau įdiegta</string>
+    <string name="error_copying_files">Nepavyko nukopijuoti failų</string>
+    <string name="preload_model">Iš anksto įkelti modelį paleidus įrenginį</string>
+</resources>
